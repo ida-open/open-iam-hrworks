@@ -39,7 +39,7 @@ werden.
 
 Externe Bezugsgrundlagen (Versionsstände vor Freigabe festzulegen):
 
-- Open IAM: <https://github.com/pt9912/open-iam> — öffentlicher Quellvertrag und Anforderungen an führende Quellen.
+- Open IAM: <https://github.com/ida-open/open-iam> — öffentlicher Quellvertrag und Anforderungen an führende Quellen.
 - HR WORKS Developer Hub: <https://developers.hrworks.de/>.
 - OpenAPI v2: <https://api.hrworks.de/v2/openapi.yaml>.
 

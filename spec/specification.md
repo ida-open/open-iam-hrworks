@@ -282,7 +282,7 @@ Kernframeworks abzugleichen. Keine Personalwerte oder Geheimnisse in Attributen;
 
 Quellen:
 
-- <https://github.com/pt9912/open-iam/blob/main/spec/specification.md>
+- <https://github.com/ida-open/open-iam/blob/main/spec/specification.md>
 - <https://api.hrworks.de/v2/openapi.yaml>
 - <https://api.hrworks.de/v2/openapi.yaml>
 - <https://help.hrworks.de/administrator>
